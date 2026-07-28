@@ -6,18 +6,6 @@ An intelligent HR chatbot equipped with a custom-built, multi-layered security p
 
 ---
 
-## 📑 Table of Contents
-- [Project Overview](#-project-overview)
-- [Key Features](#-key-features)
-- [Security Framework](#-the-security-framework)
-- [Tech Stack](#-tech-stack)
-- [Dashboard Architecture](#-dashboard-architecture)
-- [Getting Started](#-getting-started)
-- [Research Value](#-research-value)
-- [License](#-license)
-
----
-
 ## 🚀 Project Overview
 
 While AI tools can efficiently handle HR tasks—like fetching salaries, leave balances, and documents—they are inherently vulnerable to prompt injections and system leakage. 
