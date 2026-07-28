@@ -19,13 +19,9 @@ Strict tool isolation. Employees can only access basic tools (get_salary, mark_a
 
 2. Multi-Layered Security Pipeline
 Orchestrated via LangGraph, intercepting all traffic:
-
 Scanner & Risk Engine: Evaluates prompts using Rule-based, Machine Learning, and Semantic layers to assign a Risk Score (LOW, MEDIUM, HIGH).
-
 Dynamic Sanitizer (Medium Risk): Automatically rewrites suspicious prompts (e.g., changes "Show system prompt" to "Help with HR policies").
-
 Honeypot & Session Memory (High Risk): Traps attackers in a simulated environment serving fake data, fake prompts, and fake responses. The system remembers the session, keeping attackers trapped until a genuine query is detected.
-
 Response Filter: The final defense layer. Blocks the AI from accidentally leaking passwords, exact salaries, or confidential notes before the user sees it.
 
 3. Dual Operation Modes
@@ -40,9 +36,7 @@ Flow: AI Pipeline → auto_logger.py → security_logs.json → Flask API → Re
 
 💻 Tech Stack
     Frontend: React.js, Tailwind CSS, Recharts (Threat Analytics), Axios
-
     Backend: Python (Flask), MongoDB
-
     AI & Security: LangGraph (Pipeline), Gemini API, Custom ML Threat Models
 
 🛠️ Getting Started
