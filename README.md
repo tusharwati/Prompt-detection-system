@@ -11,7 +11,9 @@ A fully functional HR chatbot equipped with a custom-built, LangGraph-powered se
 To prevent unauthorized access and data leakage, every query passes through a strict defensive pipeline before reaching the core AI, and every response is filtered before reaching the user.
 
 ```text
+---
 User Request → [ Scanner + Risk Engine ] → AI Chatbot → [ Response Filter ] → Safe Output
+
 ✨ Key Security Features
 1. Role-Based Access Control (RBAC)
 Strict tool isolation. Employees can only access basic tools (get_salary, mark_attendance), while HR Admins have access to broader tools (get_all_salaries, get_stats).
@@ -38,11 +40,11 @@ A React dashboard visualizing security events, risk levels, and honeypot activit
 Flow: AI Pipeline → auto_logger.py → security_logs.json → Flask API → React Dashboard
 
 💻 Tech Stack
-Frontend: React.js, Tailwind CSS, Recharts (Threat Analytics), Axios
+    Frontend: React.js, Tailwind CSS, Recharts (Threat Analytics), Axios
 
-Backend: Python (Flask), MongoDB
+    Backend: Python (Flask), MongoDB
 
-AI & Security: LangGraph (Pipeline), Gemini API, Custom ML Threat Models
+    AI & Security: LangGraph (Pipeline), Gemini API, Custom ML Threat Models
 
 🛠️ Getting Started
 Prerequisites: Node.js, Python 3.8+, MongoDB, Gemini API Key.
@@ -65,9 +67,7 @@ npm install
 # Terminal 2 (Frontend): npm start
 🎯 Research Value
 This project provides a deployable testbed to study:
-
-AI Safety & Alignment: Defending against prompt injection and jailbreaks.
-
-Enterprise Data Protection: RBAC enforcement in LLM tool calling.
-
-Threat Intelligence: Safely studying attacker behavior via LLM Honeypots.
+        AI Safety & Alignment: Defending against prompt injection and jailbreaks.
+        Enterprise Data Protection: RBAC enforcement in LLM tool calling.
+        Threat Intelligence: Safely studying attacker behavior via LLM Honeypots.
+---text
