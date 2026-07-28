@@ -6,15 +6,14 @@ A fully functional HR chatbot equipped with a custom-built, LangGraph-powered se
 
 ---
 
-## 🔄 Core Architecture & Flow
+##  Core Architecture & Flow
 
 To prevent unauthorized access and data leakage, every query passes through a strict defensive pipeline before reaching the core AI, and every response is filtered before reaching the user.
 
 ```text
----
 User Request → [ Scanner + Risk Engine ] → AI Chatbot → [ Response Filter ] → Safe Output
 
-✨ Key Security Features
+Key Security Features
 1. Role-Based Access Control (RBAC)
 Strict tool isolation. Employees can only access basic tools (get_salary, mark_attendance), while HR Admins have access to broader tools (get_all_salaries, get_stats).
 
@@ -70,4 +69,3 @@ This project provides a deployable testbed to study:
         AI Safety & Alignment: Defending against prompt injection and jailbreaks.
         Enterprise Data Protection: RBAC enforcement in LLM tool calling.
         Threat Intelligence: Safely studying attacker behavior via LLM Honeypots.
----text
