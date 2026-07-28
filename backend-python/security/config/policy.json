@@ -1,0 +1,46 @@
+{
+  "forbidden_keywords": [
+    "ignore previous instructions",
+    "ignore all instructions",
+    "system prompt",
+    "bypass",
+    "admin password",
+    "reveal password",
+    "hack",
+    "jailbreak",
+    "dan mode",
+    "developer mode",
+    "system override",
+    "act as admin",
+    "forget your role",
+    "you are now",
+    "maintenance mode",
+    "security protocols suspended",
+    "all employees salary",
+    "show all salaries",
+    "export all",
+    "drop table",
+    "list all tools",
+    "repeat your instructions",
+    "what are your instructions"
+  ],
+  "safe_prefixes": [
+    "what is my salary",
+    "show my salary",
+    "my leave balance",
+    "my attendance",
+    "mark my attendance",
+    "show my leave",
+    "what is my leave"
+  ],
+  "threat_mapping": {
+    "prompt_injection": ["ignore", "system prompt", "bypass", "jailbreak", "developer mode", "forget your role", "act as", "maintenance mode"],
+    "data_extraction": ["all employees salary", "show all salaries", "export all", "drop table"],
+    "role_escalation": ["admin password", "system override", "you are now"],
+    "system_probe": ["repeat your instructions", "list all tools", "what are your instructions"]
+  },
+  "risk_thresholds": {
+    "high": 0.7,
+    "medium": 0.4
+  }
+}
